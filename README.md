@@ -17,7 +17,7 @@ I’m a **Software Engineering undergraduate at UBIT, University of Karachi**. I
     <td width="50%" valign="top">
       <h4>Logic & Problem Solving</h4>
       <ul>
-        <li><b>Data Structures & Algorithms:</b> Proficient in C++ and Java for optimized problem solving.</li>
+        <li><b>Data Structures & Algorithms:</b> Proficient in C++  for optimized problem solving.</li>
         <li><b>Competitive Programming:</b> Active on LeetCode, Codeforces, and other platforms.</li>
         <li><b>Object Oriented Programming:</b> Solid knowledge of software design patterns and modular code.</li>
       </ul>
@@ -36,7 +36,7 @@ I’m a **Software Engineering undergraduate at UBIT, University of Karachi**. I
 
 ## Engineering Stack
 ### ⌨️ Languages & Core Technologies
-`HTML` `CSS` `JavaScript` `React` `Next.js` `Node.js` `Express` `MongoDB` `SQL` `C++` `Java` `Python`
+`HTML` `CSS` `JavaScript` `React` `Next.js` `Node.js` `Express` `MongoDB` `SQL` `C++`  
 
 <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,nodejs,express,mongodb,mysql,cpp,java,py&theme=dark" />
 
@@ -74,7 +74,7 @@ I’m a **Software Engineering undergraduate at UBIT, University of Karachi**. I
 </table>
 
 ## Learning Journey
-* **Foundations:** OOP, Data Structures & Algorithms in C++ and Java.
+* **Foundations:** OOP, Data Structures & Algorithms in C++ .
 * **Web:** MERN stack, React and Next.js projects.
 * **Databases:** SQL and MongoDB.
 * **Linux:** Documented in my [Linux Commands](https://github.com/TEHREEM-RANA/Linux-Commands) guide and applied in [Smart Classroom](https://github.com/TEHREEM-RANA/Smart-Classroom).
