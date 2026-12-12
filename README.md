@@ -79,8 +79,7 @@ I’m a **Software Engineering undergraduate at UBIT, University of Karachi**. I
 * **Databases:** SQL and MongoDB.
 * **Linux:** Documented in my [Linux Commands](https://github.com/TEHREEM-RANA/Linux-Commands) guide and applied in [Smart Classroom](https://github.com/TEHREEM-RANA/Smart-Classroom).
 
-## Activity & Performance
-<p align="center"><img src="activity.svg" width="100%" alt="GitHub contribution activity"/></p>
+
 
 ## Reach Out
 | Platform | Link |
